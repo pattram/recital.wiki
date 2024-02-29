@@ -1,4 +1,4 @@
-* [Home](https://github.com/pattram/cruft/wiki)
+* [Home](https://github.com/pattram/recital/wiki)
 * [Zum Selbstverständnis meiner kreativen Arbeit](https://github.com/pattram/recital/wiki/Self-concept)
 * [Videos (Kurzform)](https://github.com/pattram/recital/wiki/Videos-short-version)
 * [Videos (Langform)](https://github.com/pattram/recital/wiki/Videos-long-version)

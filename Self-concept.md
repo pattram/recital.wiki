@@ -1,1 +1,1 @@
-# Bemerkungen zum Selbstverständnis meine kreativen Arbeit
+# Zum Selbstverständnis meiner kreativen Arbeit

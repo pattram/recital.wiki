@@ -1,7 +1,5 @@
 # Zum Selbstverständnis meiner kreativen Arbeit
 
-### Work in Progress
-
 Mein Name ist Andrea Schalk, Choreographin, Bewegungs- und Performancekünstlerin.
 <br/><br/>
 Ich möchte Sie einladen, aus meinem subjektiven Blickwinkel die heutige schnelllebige Welt zu betrachten.

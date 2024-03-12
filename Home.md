@@ -3,4 +3,9 @@
 
 **Museen sind nicht bloss Orte der Aufbewahrung, sondern auch Orte der Begegnung, des Lernens und der Kommunikation.**
 
-_Andrea Schalk_, Performance Künstlerin
+Mein Name ist _Andrea Schalk_, Choreographin, Bewegungs- und Performancekünstlerin.
+<br/>
+Ich möchte Sie mit dieser Seite dazu einladen, aus meinem subjektiven Blickwinkel die heutige schnelllebige Welt zu betrachten.
+<br/>
+Als Bewegungs- und Performancekünstlerin ist es mir ein Anliegen, dem Fragilen und Feinfühligen eine Stimme zu geben.
+

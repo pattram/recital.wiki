@@ -1,7 +1,5 @@
 # Zum Selbstverständnis meiner kreativen Arbeit
 
-Mein Name ist Andrea Schalk, Choreographin, Bewegungs- und Performancekünstlerin.
-<br/><br/>
 Ich möchte Sie einladen, aus meinem subjektiven Blickwinkel die heutige schnelllebige Welt zu betrachten.
 Als Bewegungs- und Performancekünstlerin ist es mir ein Anliegen, dem Fragilen und Feinfühligen eine Stimme zu geben.
 <br/><br/>

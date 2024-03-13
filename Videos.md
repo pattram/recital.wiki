@@ -10,6 +10,6 @@
 
 [Erde beweg Dich](https://youtu.be/Ek-bJD84Opw) Dance and choreography by Andrea Schalk, Filmed by Micke Strid, Music by Barnens Drömmar, written by Frida Johansson
 
-![Zum Video](https://github.com/pattram/recital/blob/main/images/2.jpg)](https://github.com/pattram/recital/blob/main/videos/Erde_beweg_Dich.mp4)
+[![Zum Video](https://github.com/pattram/recital/blob/main/images/2.jpg)](https://github.com/pattram/recital/blob/main/videos/Erde_beweg_Dich.mp4)
 
 

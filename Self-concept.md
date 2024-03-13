@@ -1,8 +1,5 @@
 # Zum Selbstverständnis meiner kreativen Arbeit
 
-Ich möchte Sie einladen, aus meinem subjektiven Blickwinkel die heutige schnelllebige Welt zu betrachten.
-Als Bewegungs- und Performancekünstlerin ist es mir ein Anliegen, dem Fragilen und Feinfühligen eine Stimme zu geben.
-<br/><br/>
 Mit meiner Performance "Slow Food - An der Grenze", möchte ich die Besucher:innen für Aspekte unsere schnelllebige Zeit sensibilisieren.
 Es fällt uns immer schwerer innezuhalten, bewusst hinzuschauen. Vielleicht haben wir es sogar schon verlernt; aus welchen Gründen auch immer. <br/><br/>
 Wo sind eigentlich unsere persönlichen Grenzen? Mich als Bewegungskünstlerin beschäftigt die auch die Frage: Wo sind meine physischen Grenzen?<br/><br/>

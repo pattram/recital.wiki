@@ -10,6 +10,5 @@
 Mein Name ist Andrea Schalk, Choreographin, Bewegungs- und Performancekünstlerin.
 <br/><br/>
 Ich möchte Sie mit dieser Seite dazu einladen, aus meinem subjektiven Blickwinkel die heutige schnelllebige Welt zu betrachten.
-<br/>
 Als Bewegungs- und Performancekünstlerin ist es mir ein Anliegen, dem Fragilen und Feinfühligen eine Stimme zu geben.
 

@@ -44,7 +44,7 @@ Es folgten eine Tournée mit dem
 * > 2022 Communityprojekt ”Köra & Röra/Gubbröra” in Schweden (Gävle/Sandviken) Choreographie: Andrea Schalk und Micke Strid
 Musik: Jon Fält und Lisa Rydberg.
 
-* > 2023 Frühling Communityprojekt "Pa Vägen" in Schweden (Gävle) Choreograph:Andrea Schalk und Micke Strid
+* > 2023 Frühling Communityprojekt "Pa Vägen" in Schweden (Gävle) Choreograph: Andrea Schalk und Micke Strid
 Musik: Jon Fält und Lisa Rydberg.
 
 * > 2023 Herbst Community Tanzprojekt "HjärtVärme" in Stockholm/Sollentuna Kindergartenkinder treffen und tanzen mit Alzheimerpatienten Choreographie: Andrea Schalk und Micke Strid, Musik: Peter Bothén

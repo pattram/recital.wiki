@@ -6,7 +6,7 @@
 
 Die Alexander-Technik ist eine weltweit anerkannte Methode, sie trägt zum besseren Verständnis des Einflusses von Haltungsfehler auf die Gesundheit bei. Sie verhilft durch einen Prozess der Bewusstwerdung und Selbstbeherschung zu besseren Haltung, gelösteren Bewegungen und zu freier Atmung und letztlich zur Loslösung von negativen Verhaltungsmustern hin zu Ganzheitlicher Gesundheit.
 
-### Drei Grundprinzipien:
+### Drei Grundprinzipien
 
 * **Achtsamkeit**: Das bedeutet Bewusstheit in der Wahrnehmung der persönlichen Verhaltensmuster.
 

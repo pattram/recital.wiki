@@ -11,7 +11,7 @@
 
 * > 1984-1993 Mitwirkung bei ′′Cats′′ am Theater an der Wien und im Ronacher sowie in Basel, Amsterdam und mit Gastspielen in Moskau und der DDR
 
-* > 1992 Jacques Offenbachs ′′Pariser Leben" im Stift Melk Intendant: Heinz Ehrenfreund Regie: Mike Fields
+* > 1992 Jacques Offenbachs ′′Pariser Leben" im Stift Melk Intendant: Heinz Ehrenfreund, Regie: Mike Fields
 
 * > 1993-2009 lebte und arbeitete ich in Schweden als Choreographin, Performancekünstlerin, Tänzerin, Zirkus/Trapezkünstlerin und Varitéartistin. 
 
@@ -44,7 +44,7 @@ Es folgten eine Tournée mit dem
 * > 2022 Communityprojekt ”Köra & Röra/Gubbröra” in Schweden (Gävle/Sandviken) Choreographie: Andrea Schalk und Micke Strid
 Musik: Jon Fält und Lisa Rydberg.
 
-* > 2023 Frühling Communityprojekt "Pa Vägen" in Schweden (Gävle) Choreograph: Andrea Schalk und Micke Strid
+* > 2023 Frühling Communityprojekt "Pa Vägen" in Schweden (Gävle) Choreograph: Andrea Schalk und Micke Strid,
 Musik: Jon Fält und Lisa Rydberg.
 
 * > 2023 Herbst Community Tanzprojekt "HjärtVärme" in Stockholm/Sollentuna Kindergartenkinder treffen und tanzen mit Alzheimerpatienten Choreographie: Andrea Schalk und Micke Strid, Musik: Peter Bothén

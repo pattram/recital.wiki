@@ -1,6 +1,7 @@
 * [Home](https://github.com/pattram/recital/wiki)
 * [Zum Selbstverständnis meiner kreativen Arbeit](https://github.com/pattram/recital/wiki/Self-concept)
 * [Biographisches](https://github.com/pattram/recital/wiki/Biography)
+* [Ein Unterrichtsangebot: Alexander Technik](https://github.com/pattram/recital/wiki/Alexander-technique)
 * [Videos](https://github.com/pattram/recital/wiki/Videos)
 * [Literaturempfehlungen](https://github.com/pattram/recital/wiki/Recommended-reading)
 * [Termine](https://github.com/pattram/recital/wiki/Appointments)

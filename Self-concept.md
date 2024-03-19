@@ -1,5 +1,9 @@
 # Zum Selbstverständnis meiner kreativen Arbeit
 
+
+
+<img src="https://github.com/pattram/recital/blob/main/images/6.jpg" height = "300"/>  Bild: Ursula Linderbauer
+
 Wo sind eigentlich unsere persönlichen Grenzen? Mich als Bewegungskünstlerin beschäftigt die Frage: Wo sind meine physischen Grenzen?<br/><br/>
 Mit meiner Performance "Slow Food - An der Grenze" möchte ich die Besucher:innen für Aspekte unsere schnelllebige Zeit sensibilisieren.
 Es fällt uns immer schwerer innezuhalten, bewusst hinzuschauen. Vielleicht haben wir es sogar schon verlernt; aus welchen Gründen auch immer. <br/><br/>

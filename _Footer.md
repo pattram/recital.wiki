@@ -1,1 +1,1 @@
-Impressum: Andrea Schalk, EMailadresse, http://tinyurl.com/recital25
+Impressum: Andrea Schalk, andreaschalk@gmail.com,  http://tinyurl.com/recital25

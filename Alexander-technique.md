@@ -17,7 +17,7 @@ Die Alexander Technik ist eine weltweit anerkannte Methode, sie trägt zum besse
 Die Alexander Technik ist eine pädagogische Methode die jedoch auch präventive Wirkung hat. Dabei geht es nicht um das "richtige" Verhalten, sondern um den bewussten angemessenen Einsatz unserer Energie.
 
 
-### Persönliches zur Alexander Technik:
+### Persönliches zur Alexander Technik
 
 Ich suchte ich nach etwas, das mich wieder in Balance bringt und worauf ich mich verlassen konnte. Denn nach Jahrzehnte langer physischer harter Arbeit als Sportlerin, Tänzerin und Zirkusartistin verlangte mein Körper jetzt deutlich nach mehr Ruhe Aufmerksamkeit und Achtsamkeit.
 
@@ -37,6 +37,4 @@ Die Alexander Technik ist eine Herausforderung aber gleichzeitig eine große Ber
 
 Ich freue mich wenn ich Ihr Interesse wecken konnte und auf eine baldige Rückmeldung. 
 
-Mit freundlichen Grüßen
-Andrea Schalk
 Anfrage bitte unter: andreaschalk@gmail.com

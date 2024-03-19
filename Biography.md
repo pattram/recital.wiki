@@ -1,8 +1,9 @@
-# Biographie
-
+# Biographisches
 
 <img src="https://github.com/pattram/recital/blob/main/images/6.jpg" height = "300"/>
-<img src="https://github.com/pattram/recital/blob/main/images/7.png" height = "300"/> Bilder: Ursula Linderbauer
+<img src="https://github.com/pattram/recital/blob/main/images/7.png" height = "300"/>  Bilder: Ursula Linderbauer
+
+<br/><br/>
 
 **Meine Karriere begann als mehrfache österreichische Staatsmeisterin im Geräteturnen und mit internationalen Erfolgen wie der Teilnahme an den Turn-Weltmeisterschaften 1983 in Budapest.**
 

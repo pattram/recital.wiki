@@ -15,7 +15,7 @@
 
 * > 1993-2009 lebte und arbeitete ich in Schweden als Choreographin, Performancekünstlerin, Tänzerin, Zirkus/Trapezkünstlerin und Varitéartistin. 
 
-**Es folgten eine Tournée mit dem**
+Es folgten eine Tournée mit dem
  
 * > Cirkus Cirkör, der bekanntesten Neuzirkuskompanie in Schweden, von Malmö bis Kiruna, sowie das Zirkusfestival ′′Tollwood“ in München und ′′Roskilde Rockfestival′′ in Dänemark. 
 

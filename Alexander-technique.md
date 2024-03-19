@@ -39,4 +39,4 @@ Es geht nicht um ”richtig oder falsch,” sondern um das Wählen-können ob od
 Trotz Disziplin und Genauigkeit darf der Humor nicht fehlen und der ist genauso garantiert wie die Erfolgserlebnisse.
 Die Alexander Technik ist eine Herausforderung aber gleichzeitig eine große Bereicherung für jeden von uns.
 
-Anfrage bitte unter: andreaschalk@gmail.com
+Anfragen bitte unter: andreaschalk@gmail.com

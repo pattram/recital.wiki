@@ -10,7 +10,7 @@ Die Alexander-Technik ist eine weltweit anerkannte Methode, sie trägt zum besse
 
 * **Achtsamkeit**: Das bedeutet Bewusstheit in der Wahrnehmung der persönlichen Verhaltensmuster.
 
-* **Innehalten**: Bewusstes Innehalten ermöglicht auf einen inneren oder äußeren Reiz anders als gewohnt zu reagieren. Es entsteht Freiheit zwischen verschiedenen Reaktionsmöglichkeiten bewusstauszuwählen.
+* **Innehalten**: Bewusstes Innehalten ermöglicht auf einen inneren oder äußeren Reiz anders als gewohnt zu reagieren. Es entsteht Freiheit zwischen verschiedenen Reaktionsmöglichkeiten bewusst auszuwählen.
 
 * **Neuorientierung**: Sie zielt auf eine bewusste natürliche mentale Ausrichtung.
  
@@ -34,6 +34,7 @@ Es ist auch immer wieder eine große Freude die Bestätigungen von meinen Studen
 
 
 ### Unterrichtsprinzipien
+
 Es geht nicht um ”richtig oder falsch,” sondern um das Wählen-können ob oder wie ich weitermachen möchte. Erkennen und erlernen der der eigenen Sinneswahrnehmung. Spielerisch lernen wir ungünstige Eigenschaften abzulegen, indem wir innehalten und nicht direkt auf einen Reiz reagieren. Ob beim Sitzen, Stehen, Gehen, Laufen, Singen, Tanzen, Schauspielen oder Musizieren, es wird alles ausprobiert, nichts ausgelassen.
   
 Trotz Disziplin und Genauigkeit darf der Humor nicht fehlen und der ist genauso garantiert wie die Erfolgserlebnisse.

@@ -1,5 +1,9 @@
 # Biographie
 
+
+<img src="https://github.com/pattram/recital/blob/main/images/6.jpg" height = "300"/>
+<img src="https://github.com/pattram/recital/blob/main/images/7.png" height = "300"/> Bilder: Ursula Linderbauer
+
 **Meine Karriere begann als mehrfache österreichische Staatsmeisterin im Geräteturnen und mit internationalen Erfolgen wie der Teilnahme an den Turn-Weltmeisterschaften 1983 in Budapest.**
 
 * > 1983-1985 Dreijährige Ausbildung am Theater an der Wien unter der Leitung von Peter Weck

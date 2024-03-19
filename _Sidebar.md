@@ -1,5 +1,6 @@
 * [Home](https://github.com/pattram/recital/wiki)
 * [Zum Selbstverständnis meiner kreativen Arbeit](https://github.com/pattram/recital/wiki/Self-concept)
+* [Biographisches](https://github.com/pattram/recital/wiki/Biography)
 * [Videos](https://github.com/pattram/recital/wiki/Videos)
 * [Literaturempfehlungen](https://github.com/pattram/recital/wiki/Recommended-reading)
 * [Termine](https://github.com/pattram/recital/wiki/Appointments)

@@ -9,7 +9,7 @@ _Frederick Matthias Alexander_
 
 Die AlexanderTechnik ist eine weltweit anerkannte Methode, sie trägt zum besseren Verständnis des Einflusses von Haltungsfehler auf die Gesundheit bei. Sie verhilft durch einen Prozess der Bewusstwerdung und Selbstbeherschung zu besseren Haltung, gelösteren Bewegungen und zu freier Atmung und letztlich zur Loslösung von negativen Verhaltungsmustern hin zu Ganzheitlicher Gesundheit.
 
-Drei Grundprinzipien:
+### Drei Grundprinzipien:
 
 * **Achtsamkeit**: Das bedeutet Bewusstheit in der Wahrnehmung der persönlichen Verhaltensmuster.
 
@@ -32,7 +32,7 @@ Ein wichtiger Punkt, ich konnte meine Berufung als Bewegungskünstlerin weiter m
 
 Es ist auch immer wieder eine große Freude die Bestätigungen von meinen Studenten entgegenzunehmen, denen die Alexander Technik aus schwierigen Situationen geholfen hat.
 
-Unterricht/Workshop:
+### Unterrichtsprinzipien
 Es geht nicht um ”richtig oder falsch,” sondern um das Wählen-können ob oder wie ich weitermachen möchte. Erkennen und erlernen der der eigenen Sinneswahrnehmung. Spielerisch lernen wir ungünstige Eigenschaften abzulegen, indem wir innehalten und nicht direkt auf einen Reiz reagieren. Ob beim Sitzen, Stehen, Gehen, Laufen, Singen, Tanzen, Schauspielen oder Musizieren, es wird alles ausprobiert, nichts ausgelassen.
   
 Trotz Disziplin und Genauigkeit darf der Humor nicht fehlen und der ist genauso garantiert wie die Erfolgserlebnisse.

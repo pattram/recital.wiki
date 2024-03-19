@@ -1,6 +1,6 @@
 # Biographie
 
-Meine Karriere begann als mehrfache österreichische Staatsmeisterin im Geräteturnen und mit internationalen Erfolgen wie der Teilnahme an den Turn-Weltmeisterschaften 1983 in Budapest.
+**Meine Karriere begann als mehrfache österreichische Staatsmeisterin im Geräteturnen und mit internationalen Erfolgen wie der Teilnahme an den Turn-Weltmeisterschaften 1983 in Budapest.**
 
 * > 1983-1985 Dreijährige Ausbildung am Theater an der Wien unter der Leitung von Peter Weck
 
@@ -10,7 +10,7 @@ Meine Karriere begann als mehrfache österreichische Staatsmeisterin im Gerätet
 
 * > 1993-2009 lebte und arbeitete ich in Schweden als Choreographin, Performancekünstlerin, Tänzerin, Zirkus/Trapezkünstlerin und Varitéartistin. 
 
-Es folgten eine Tournée mit dem
+**Es folgten eine Tournée mit dem**
  
 * > Cirkus Cirkör, der bekanntesten Neuzirkuskompanie in Schweden, von Malmö bis Kiruna, sowie das Zirkusfestival ′′Tollwood“ in München und ′′Roskilde Rockfestival′′ in Dänemark. 
 
@@ -42,4 +42,4 @@ Musik: Jon Fält und Lisa Rydberg.
 * > 2023 Frühling Communityprojekt "Pa Vägen" in Schweden (Gävle) Choreograph:Andrea Schalk und Micke Strid
 Musik: Jon Fält und Lisa Rydberg.
 
-* > 2023 Herbst CommunityTanzprojekt "HjärtVärme" in Stockholm/Sollentuna Kindergartenkinder treffen und tanzen mit Alzheimerpatienten Choreographie: Andrea Schalk und Micke Strid, Musik: Peter Bothén
+* > 2023 Herbst Community Tanzprojekt "HjärtVärme" in Stockholm/Sollentuna Kindergartenkinder treffen und tanzen mit Alzheimerpatienten Choreographie: Andrea Schalk und Micke Strid, Musik: Peter Bothén

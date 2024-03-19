@@ -25,4 +25,4 @@
 
 [DU Da](https://www.youtube.com/watch?v=IArUX66FDXA) Dance & Music Performance, Work in Progress created by Andrea Schalk and Boldy Kirali.
 
-<img src="https://github.com/pattram/recital/blob/main/images/4.jpg" height="200" />
+<img src="https://github.com/pattram/recital/blob/main/images/4.jpg" height="220" />

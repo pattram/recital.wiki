@@ -30,7 +30,7 @@ Ein wichtiger Punkt, ich konnte meine Berufung als Bewegungskünstlerin weiter m
 Es ist auch immer wieder eine große Freude die Bestätigungen von meinen Studenten entgegenzunehmen, denen die Alexander Technik aus schwierigen Situationen geholfen hat.
 
 <img src="https://github.com/pattram/recital/blob/main/images/8.jpg" height = "350"/>
-<img src="https://github.com/pattram/recital/blob/main/images/9.png" height = "350"/>  
+<img src="https://github.com/pattram/recital/blob/main/images/9.jpg" height = "350"/>  
 
 
 ### Unterrichtsprinzipien

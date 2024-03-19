@@ -29,8 +29,8 @@ Ein wichtiger Punkt, ich konnte meine Berufung als Bewegungskünstlerin weiter m
 
 Es ist auch immer wieder eine große Freude die Bestätigungen von meinen Studenten entgegenzunehmen, denen die Alexander Technik aus schwierigen Situationen geholfen hat.
 
-<img src="https://github.com/pattram/recital/blob/main/images/8.jpg" height = "350"/>
-<img src="https://github.com/pattram/recital/blob/main/images/9.jpg" height = "350"/>  
+<img src="https://github.com/pattram/recital/blob/main/images/8.jpg" height = "360"/>
+<img src="https://github.com/pattram/recital/blob/main/images/9.jpg" height = "360"/>  
 
 
 ### Unterrichtsprinzipien
@@ -38,7 +38,5 @@ Es geht nicht um ”richtig oder falsch,” sondern um das Wählen-können ob od
   
 Trotz Disziplin und Genauigkeit darf der Humor nicht fehlen und der ist genauso garantiert wie die Erfolgserlebnisse.
 Die Alexander Technik ist eine Herausforderung aber gleichzeitig eine große Bereicherung für jeden von uns.
-
-Ich freue mich wenn ich Ihr Interesse wecken konnte und auf eine baldige Rückmeldung. 
 
 Anfrage bitte unter: andreaschalk@gmail.com

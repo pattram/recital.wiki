@@ -31,7 +31,7 @@ Es ist auch immer wieder eine große Freude die Bestätigungen von meinen Studen
 
 <img src="https://github.com/pattram/recital/blob/main/images/8.jpg" height = "360"/>
 <img src="https://github.com/pattram/recital/blob/main/images/10.jpg" height = "360"/>  
-<img src="https://github.com/pattram/recital/blob/main/images/11.jpg" height = "360"/>  
+<img src="https://github.com/pattram/recital/blob/main/images/4.jpg" height = "360"/>  
 
 ### Unterrichtsprinzipien
 

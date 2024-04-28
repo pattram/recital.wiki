@@ -1,6 +1,6 @@
 # Videos
  
-[Klangkörper - Work in progress](https://youtu.be/qWYXCpzhz0Y) Dance and movement by Andrea Schalk, Music by Peter Bothén  in a rehearsal of Klangkörper - Kropp & Klarinett autumn 2023, Stockholm.
+[Klangkörper - Work in progress](https://youtu.be/bdJka5O7rps) Dance and movement by Andrea Schalk, Music by Peter Bothén  in a rehearsal of Klangkörper - Kropp & Klarinett autumn 2023, Stockholm.
 
 <img src="https://github.com/pattram/recital/blob/main/images/1.jpg" height="200" />
 <br/><br/>

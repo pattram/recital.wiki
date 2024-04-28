@@ -3,8 +3,9 @@
 ## Slowfood
 ### Ein physischer Kommentar über unsere schnelllebige Zeit
 
-Als Gegenpol der heutigen Informationsflut, der wir ausgesetzt sind, lade ich Sie ein, aus Ihrem subjektiven Blickwinkel die heutige Welt zu betrachten. "Als Bewegungs - und Performancekünstlerin ist es mir ein Anliegen den
-Feinfühligen und Fragilen eine Stimme zu geben.”
+<img src="https://github.com/pattram/recital/blob/main/images/13.jpg" height = "200"/>
+<img src="https://github.com/pattram/recital/blob/main/images/14.jpg" height = "200"/>
+<img src="https://github.com/pattram/recital/blob/main/images/15.jpg" height = "200"/>
 
 #### Musik
 Lisa Rydberg

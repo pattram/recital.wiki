@@ -12,7 +12,7 @@ Lisa Rydberg
 
 #### Raumgestaltung
 Vier Filme gehen in Loop, wobei jeweils ein Film an jede Wand projiziert ist.
-Am Boden ein Quadrat 2x2 Meter, in dem eine Performance mit mir selbst entsteht.
+Am Boden ein Quadrat 2x2 Meter, in dem eine Körper-Performance entsteht.
 
 #### Dauer der Performance
 ca. 15 min.

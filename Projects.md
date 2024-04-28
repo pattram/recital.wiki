@@ -3,9 +3,9 @@
 ## Slowfood
 ### Ein physischer Kommentar über unsere schnelllebige Zeit
 
-<img src="https://github.com/pattram/recital/blob/main/images/13.jpg" height = "300"/>
-<img src="https://github.com/pattram/recital/blob/main/images/14.jpg" height = "300"/>
-<img src="https://github.com/pattram/recital/blob/main/images/15.jpg" height = "300"/>
+<img src="https://github.com/pattram/recital/blob/main/images/13.jpg" height = "350"/>
+<img src="https://github.com/pattram/recital/blob/main/images/14.jpg" height = "350"/>
+<img src="https://github.com/pattram/recital/blob/main/images/15.jpg" height = "350"/>
 
 #### Musik
 Lisa Rydberg

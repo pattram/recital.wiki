@@ -1,6 +1,6 @@
 # Peter Bothén
 
-<img src="https://github.com/pattram/recital/blob/main/images/16.jpg" height = "300"/>  Photo: Kasia Syty
+<img src="https://github.com/pattram/recital/blob/main/images/16.png" height = "300"/>  Photo: Kasia Syty
 
 Peter has been active as a musician and songwriter for many years.
 
@@ -12,6 +12,5 @@ Peter has played theater music at Stadsteatern, Royal Dramatic Theatre, Jordcirc
 
 Peter composes music for theater and dance performances and for his own music group Duo Alan.
 
-
-[https://peterbothen.se](https://peterbothen.se)
-mail:pb@peterbothen.se
+[https://peterbothen.se](https://peterbothen.se) <br/>
+pb@peterbothen.se

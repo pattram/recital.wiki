@@ -4,8 +4,5 @@ Bewegte und berührende Momente, ein Innehalten, ein Zuhören, ein Miteinander s
 
 <img src="https://github.com/pattram/recital/blob/main/images/1.jpg" height="350" />
 
-### Tanz und Performance
-Andrea Schalk
-
 ### Musik
 Peter Bothén

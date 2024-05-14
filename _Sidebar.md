@@ -3,6 +3,8 @@
 * [Biographisches](https://github.com/pattram/recital/wiki/Biography)
 * [Ein Unterrichtsangebot: Alexander Technik](https://github.com/pattram/recital/wiki/Alexander-technique)
 * [Aktuelle Projekte](https://github.com/pattram/recital/wiki/Projects)
+  * [Klangkörper](https://github.com/pattram/recital/wiki/Klangkörper)
+  * [Slowfood](https://github.com/pattram/recital/wiki/Slowfood)
 * Meine künstlerischen Wegbegleiter:innen
   * [Peter Bothén](https://github.com/pattram/recital/wiki/Peter_Bothens)
 * [Videos](https://github.com/pattram/recital/wiki/Videos)

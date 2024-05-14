@@ -1,4 +1,4 @@
-# Peter Bothén
+# Peter Bothén  ‐ clarinets and saxophone
 
 <img src="https://github.com/pattram/recital/blob/main/images/16.png" height = "300"/>  Photo: Kasia Syty
 

@@ -4,7 +4,7 @@ Bewegte und berührende Momente, ein Innehalten, ein Zuhören, ein Miteinander s
 
 [Trailer auf Youtube](https://www.youtube.com/watch?v=bdJka5O7rps) <br/>
 
-<img src="https://github.com/pattram/recital/blob/main/images/1.png" height="300" />
+<img src="https://github.com/pattram/recital/blob/main/images/1a.png" height="300" />
 
 ### Musik
 Peter Bothén

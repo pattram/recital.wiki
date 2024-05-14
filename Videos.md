@@ -2,7 +2,7 @@
  
 [Klangkörper - Work in progress](https://youtu.be/bdJka5O7rps) Dance and movement by Andrea Schalk, Music by Peter Bothén  in a rehearsal of Klangkörper - Kropp & Klarinett autumn 2023, Stockholm.
 
-<img src="https://github.com/pattram/recital/blob/main/images/1.png" height="200" />
+<img src="https://github.com/pattram/recital/blob/main/images/1a.png" height="200" />
 <br/><br/>
 
 [An der Grenze – Gjord med Clipchamp](https://youtu.be/IGD5bO4wx5U) Choreography and idea by Andrea Schalk. Site Specific, Slowfood,  movement inspired by the the enviroment around us and how to see it with new eyes, remix reused.

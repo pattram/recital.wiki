@@ -2,7 +2,7 @@
 * [Zum Selbstverständnis meiner kreativen Arbeit](https://github.com/pattram/recital/wiki/Self-concept)
 * [Biographisches](https://github.com/pattram/recital/wiki/Biography)
 * [Ein Unterrichtsangebot: Alexander Technik](https://github.com/pattram/recital/wiki/Alexander-technique)
-* [Aktuelle Projekte](https://github.com/pattram/recital/wiki/Projects)
+* Aktuelle Projekte
   * [Klangkörper](https://github.com/pattram/recital/wiki/Klangkörper)
   * [Slowfood](https://github.com/pattram/recital/wiki/Slowfood)
 * Meine künstlerischen Wegbegleiter:innen

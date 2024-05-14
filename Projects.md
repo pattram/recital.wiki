@@ -6,8 +6,12 @@
 
 Bewegte und berührende Momente, ein Innehalten, ein Zuhören, ein Miteinander schwingen. Ein Instrument, das eine Tänzerin bewegt, eine Tänzerin, die ein Instrument bewegt und ein aus diesem Miteinander entstehender spannender Dialog, der getragen wird von einer Prämisse, die der Existenzphilosophie und Logopädie von Viktor Frankl entspringt. Durch eine Einstellung zum Leben, die den bedingungslosen Sinn des Lebens bejaht. Getragen also von einem bedingungslosen Ja zum Leben.
 
+<img src="https://github.com/pattram/recital/blob/main/images/1.jpg" height="350" />
+
 #### Musik
 Peter Bothén
+
+<br/><br/>
 
 ## Slowfood
 ### Ein physischer Kommentar über unsere schnelllebige Zeit

@@ -3,7 +3,7 @@
 
 :mega: **Museen sind nicht bloss Orte der Aufbewahrung, sondern auch Orte der Begegnung, des Lernens und der Kommunikation.**
 
-<img src="https://github.com/pattram/recital/blob/main/images/1.jpg" height = "200"/>
+<img src="https://github.com/pattram/recital/blob/main/images/1.png" height = "200"/>
 <img src="https://github.com/pattram/recital/blob/main/images/2.jpg" height = "200"/>
 <img src="https://github.com/pattram/recital/blob/main/images/3.jpg" height = "200"/>
 <br/><br/>

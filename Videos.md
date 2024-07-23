@@ -26,3 +26,11 @@
 [DU Da](https://www.youtube.com/watch?v=IArUX66FDXA) Dance & Music Performance, Work in Progress created by Andrea Schalk and Boldy Kirali.
 
 <img src="https://github.com/pattram/recital/blob/main/images/10.jpg" height="240" />
+
+
+<br/><br/>
+
+[STHLM-KLARA](https://youtu.be/ESm-AxmAsS0) Choreographie und Idee: Andrea Schalk, Lisa Arenö-Andersson, Micke Strid und Peter Bothén; Mitwirkende der Tanz-Performance: Andrea Schalk, Lisa Arenö-Andersson und Micke Strid; Musik: Peter Bothén (Klarinette) und Hjalmar Öhrström (Percussive Instrumente).
+
+<img src="https://github.com/pattram/recital/blob/main/images/10.jpg" height="240" />
+

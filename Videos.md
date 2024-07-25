@@ -20,14 +20,12 @@
 [Erde beweg Dich](https://youtu.be/Ek-bJD84Opw) Dance and choreography by Andrea Schalk, Filmed by Micke Strid, Music by Barnens Drömmar, written by Frida Johansson.
 
 <img src="https://github.com/pattram/recital/blob/main/images/2.jpg" height="200" />
-
 <br/><br/>
 
 [Efter Sol Kommer Regn](https://www.youtube.com/watch?v=CNPY_UBMXG0) En dans och musikföreställning av gruppen Lekamer som spelades på AliasTeatern typ 2003? Koreografi och dans: Lisa Arenö-Andersson, Andrea Schalk &  Micke Strid.Musik av och med Peter Bothén.
 
 
 <img src="https://github.com/pattram/recital/blob/main/images/5.jpg" height="200" />
-
 <br/><br/>
 
 [DU Da](https://www.youtube.com/watch?v=IArUX66FDXA) Dance & Music Performance, Work in Progress created by Andrea Schalk and Boldy Kirali.

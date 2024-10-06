@@ -5,10 +5,11 @@
 <br/>
 Tag Plats Kalmar was created on site in Kalmar in the spring of 2024, a community dance project by
 choreographer Micke Strid together with participants from Kalmar and Öland on behalf of Region
-Kalmar. This spring, Micke has also collaborated with Rebecca Schagerström-Allen (Dance Developer
+Kalmar.
+
+This spring, Micke has also collaborated with Rebecca Schagerström-Allen (Dance Developer
 Sörmland) to run Dance for Parkinson in Eskilstuna and Katrineholm under the auspices of Scenkonst
-Sörmland, the project continues during the autumn -24.
-<br/>
+Sörmland, the project continues during the autumn 2024.
 
 In the autumn of 2023 in Sollentuna (Edsberg), the community project "Heart Warmth" was born.
 Participants in the project were the day activities Edsbergsstugan and the preschool Bikupan, who

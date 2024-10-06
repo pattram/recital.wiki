@@ -8,6 +8,7 @@ choreographer Micke Strid together with participants from Kalmar and Öland on b
 Kalmar. This spring, Micke has also collaborated with Rebecca Schagerström-Allen (Dance Developer
 Sörmland) to run Dance for Parkinson in Eskilstuna and Katrineholm under the auspices of Scenkonst
 Sörmland, the project continues during the autumn -24.
+<br/>
 
 In the autumn of 2023 in Sollentuna (Edsberg), the community project "Heart Warmth" was born.
 Participants in the project were the day activities Edsbergsstugan and the preschool Bikupan, who

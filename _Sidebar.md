@@ -7,6 +7,7 @@
   * [Slowfood](https://github.com/pattram/recital/wiki/Slowfood)
 * Meine künstlerischen Wegbegleiter:innen
   * [Peter Bothén](https://github.com/pattram/recital/wiki/Peter_Bothens)
+  * [Micke Strid](https://github.com/pattram/recital/wiki/Micke_Strid)
 * [Videos](https://github.com/pattram/recital/wiki/Videos)
 * [Literaturempfehlungen](https://github.com/pattram/recital/wiki/Recommended-reading)
 * [Termine](https://github.com/pattram/recital/wiki/Appointments)

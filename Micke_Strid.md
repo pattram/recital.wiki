@@ -1,6 +1,8 @@
 # Micke Strid  ‐ choreographer and dancer
 
-<img src="https://github.com/pattram/recital/blob/main/images/22.png" height = "300"/>  
+<img src="https://github.com/pattram/recital/blob/main/images/22.jpg" height = "250"/>  
+<img src="https://github.com/pattram/recital/blob/main/images/20.jpg" height = "250"/> 
+<img src="https://github.com/pattram/recital/blob/main/images/21.jpg" height = "250"/> 
 
 <br/>
 Tag Plats Kalmar was created on site in Kalmar in the spring of 2024, a community dance project by

@@ -5,7 +5,8 @@
 <img src="https://github.com/pattram/recital/blob/main/images/25.jpg" height="250" />
 <img src="https://github.com/pattram/recital/blob/main/images/26.jpg" height="250" />
 
-
+<br/>
+<br/>
 Wenn wir uns treffen und gemeinsam tanzen, lassen wir den Tanz zu einem künstlerischen Werkzeug werden, um durch Kreativität, Freude, Musikalität, Bewegung und Gemeinschaft Gesundheit zu erreichen. 
 
 Wir gehen dabei von den individuellen Voraussetzungen und Bewegungsmöglichkeiten der Teilnehmer:innen aus.

@@ -88,5 +88,6 @@ Mikael trained as a dancer at the Ballet Academy in Stockholm.
 mickestridalainen@gmail.com
 
 <br/>
-<br/>
+
+***
 Photos Björn Pehrson, Michael Johansson and Peter Bothén

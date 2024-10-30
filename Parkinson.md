@@ -1,9 +1,9 @@
 # Tanz mit Parkisons
 
 
-<img src="https://github.com/pattram/recital/blob/main/images/24.jpg" height="300" />
-<img src="https://github.com/pattram/recital/blob/main/images/25.jpg" height="300" />
-<img src="https://github.com/pattram/recital/blob/main/images/26.jpg" height="300" />
+<img src="https://github.com/pattram/recital/blob/main/images/24.jpg" height="250" />
+<img src="https://github.com/pattram/recital/blob/main/images/25.jpg" height="250" />
+<img src="https://github.com/pattram/recital/blob/main/images/26.jpg" height="250" />
 
 
 Wenn wir uns treffen und gemeinsam tanzen, lassen wir den Tanz zu einem künstlerischen Werkzeug werden, um durch Kreativität, Freude, Musikalität, Bewegung und Gemeinschaft Gesundheit zu erreichen. 
@@ -24,3 +24,5 @@ Email:[andreaschalk@gmail.com](mailto:andreaschalk@gmail.com)
 
 <img src="https://github.com/pattram/recital/blob/main/images/27.jpg" height="300" />
 
+***
+Photos by Björn Pehrson

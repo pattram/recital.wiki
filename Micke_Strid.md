@@ -90,4 +90,4 @@ mickestridalainen@gmail.com
 <br/>
 
 ***
-Photos Björn Pehrson, Michael Johansson and Peter Bothén
+Photos by Björn Pehrson, Michael Johanson and Peter Bothén

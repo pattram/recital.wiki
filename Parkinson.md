@@ -1,7 +1,9 @@
 # Tanz mit Parkisons
 
 
-<img src="https://github.com/pattram/recital/blob/main/images/1a.png" height="300" />
+<img src="https://github.com/pattram/recital/blob/main/images/24.jpg" height="300" />
+<img src="https://github.com/pattram/recital/blob/main/images/25.jpg" height="300" />
+<img src="https://github.com/pattram/recital/blob/main/images/26.jpg" height="300" />
 
 
 Wenn wir uns treffen und gemeinsam tanzen, lassen wir den Tanz zu einem künstlerischen Werkzeug werden, um durch Kreativität, Freude, Musikalität, Bewegung und Gemeinschaft Gesundheit zu erreichen. 
@@ -18,6 +20,7 @@ Sowohl in Schweden als auch international wächst der Bereich rund um die Verbin
 
 Wenn Sie Fragen haben können Sie sich gerne an uns wenden:
 Andrea Schalk und Mikael Strid
-Mehr über uns finden sie unter:  [http://tinyurl.com/recital25](https://tinyurl.com/recital25/videos)
-
 Email:[andreaschalk@gmail.com](mailto:andreaschalk@gmail.com)
+
+<img src="https://github.com/pattram/recital/blob/main/images/27.jpg" height="300" />
+

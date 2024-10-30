@@ -1,9 +1,6 @@
 # Micke Strid  ‐ choreographer and dancer
 
 <img src="https://github.com/pattram/recital/blob/main/images/22.jpg" height = "250"/>  
-<img src="https://github.com/pattram/recital/blob/main/images/20.jpg" height = "250"/> 
-<img src="https://github.com/pattram/recital/blob/main/images/21.jpg" height = "250"/> 
-
 <br/>
 Tag Plats Kalmar was created on site in Kalmar in the spring of 2024, a community dance project by
 choreographer Micke Strid together with participants from Kalmar and Öland on behalf of Region
@@ -12,6 +9,9 @@ Kalmar.
 This spring, Micke has also collaborated with Rebecca Schagerström-Allen (Dance Developer
 Sörmland) to run Dance for Parkinson in Eskilstuna and Katrineholm under the auspices of Scenkonst
 Sörmland, the project continues during the autumn 2024.
+
+<img src="https://github.com/pattram/recital/blob/main/images/20.jpg" height = "250"/> 
+<img src="https://github.com/pattram/recital/blob/main/images/21.jpg" height = "250"/> 
 
 In the autumn of 2023 in Sollentuna (Edsberg), the community project "Heart Warmth" was born.
 Participants in the project were the day activities Edsbergsstugan and the preschool Bikupan, who
@@ -86,3 +86,7 @@ Mikael trained as a dancer at the Ballet Academy in Stockholm.
 
 [https://www.youtube.com/playlist?app=desktop&list=UU5CxXGGZCXzqW1Xu2mr9uWA](https://www.youtube.com/playlist?app=desktop&list=UU5CxXGGZCXzqW1Xu2mr9uWA)<br/>
 mickestridalainen@gmail.com
+
+<br/>
+<br/>
+Photos Björn Pehrson, Michael Johansson and Peter Bothén

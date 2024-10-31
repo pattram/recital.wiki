@@ -17,8 +17,8 @@ Jede und jeder ist willkommen und Sie können gerne Ihren Partner, Freund oder B
 
 Sowohl in Schweden als auch international wächst der Bereich rund um die Verbindung von Tanz und Gesundheit. Es gibt ausgebildete Tanzpädagogen, Choreographen oder Tänzer mit langjähriger und fundierter Erfahrung, die die Tanzkurse mit dem Schwerpunkt Tanz leiten.
 
-Sollten Sie als Verein oder Institution Interesse an so einem Angebot haben wenden sie sich bitte unter: Email:[andreaschalk@gmail.com](mailto:andreaschalk@gmail.com)
-an Andrea Schalk und Mikael Strid. Auch für weitere Fragen stehen wir natürlich gerne zur Verfügung.
+Sollten Sie Interesse an so einem Angebot haben wenden sie sich bitte unter: Email:[andreaschalk@gmail.com](mailto:andreaschalk@gmail.com)
+an Andrea Schalk und Mikael Strid. Auch für Fragen stehen wir natürlich gerne zur Verfügung.
 
 <img src="https://github.com/pattram/recital/blob/main/images/27.jpg" height="300" />
 

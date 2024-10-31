@@ -5,7 +5,7 @@
 * Aktuelle Projekte
   * [Klangkörper](https://github.com/pattram/recital/wiki/Klangkörper)
   * [Slowfood](https://github.com/pattram/recital/wiki/Slowfood)
-  * [Tanz mit Parkinson's](https://github.com/pattram/recital/wiki/Parkinson)
+  * [Tanz mit Parkinson](https://github.com/pattram/recital/wiki/Parkinson)
 * Meine künstlerischen Wegbegleiter:innen
   * [Peter Bothén](https://github.com/pattram/recital/wiki/Peter_Bothens)
   * [Micke Strid](https://github.com/pattram/recital/wiki/Micke_Strid)

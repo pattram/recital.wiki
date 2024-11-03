@@ -1,4 +1,4 @@
-# Tanz mit Parkison
+# Tanz mit Parkinson
 
 
 <img src="https://github.com/pattram/recital/blob/main/images/24.jpg" height="250" />
